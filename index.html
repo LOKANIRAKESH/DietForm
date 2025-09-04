@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Details for diet plan</title>
+    <style>
+      /* CSS Styles */
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 20px;
+      }
+
+      h1 {
+        text-align: center;
+        color: #333;
+        margin-bottom: 30px;
+      }
+
+      h2 {
+        color: #444;
+        border-bottom: 2px solid #ddd;
+        padding-bottom: 10px;
+        margin-top: 0;
+      }
+
+      .row1, .row2, .row3 {
+        display: flex;
+        gap: 20px;
+        margin-bottom: 20px;
+        flex-wrap: wrap;
+      }
+
+      .row1col1, .row1col2, .row3 > div {
+        flex: 1;
+        min-width: 300px;
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+
+      td {
+        padding: 10px;
+        border-bottom: 1px solid #eee;
+      }
+
+      td:first-child {
+        font-weight: bold;
+        color: #555;
+      }
+
+      input[type="text"], 
+      input[type="email"], 
+      select {
+        width: 100%;
+        padding: 8px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        box-sizing: border-box;
+      }
+
+      input[type="radio"] {
+        margin-right: 5px;
+      }
+
+      label {
+        margin-right: 15px;
+        color: #666;
+      }
+
+      .row2 table td:first-child {
+        width: 25%;
+      }
+
+      .row2 table td:not(:first-child) {
+        text-align: center;
+      }
+
+      .row3 table {
+        width: 100%;
+      }
+
+      .row3 table td {
+        padding: 8px 0;
+      }
+
+      .submit-btn {
+        display: block;
+        width: 200px;
+        margin: 30px auto;
+        padding: 12px;
+        background-color: #4CAF50;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 16px;
+        text-align: center;
+      }
+
+      .submit-btn:hover {
+        background-color: #45a049;
+      }
+
+      /* Responsive adjustments */
+      @media (max-width: 768px) {
+        .row1, .row2, .row3 {
+          flex-direction: column;
+        }
+        
+        .row1col1, .row1col2, .row3 > div {
+          min-width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <script>
+      // JavaScript Variables
+      var FirstName;
+      var LastName;
+      var Gender;
+      var Email;    
+      var Age;
+      var Height;
+      var Diabetes;
+      var BloodPressure;  
+      var Hypertension;
+      var Sugar;
+      var Thyroid;
+      var Acidity;
+      var PCOD;
+      var Alergies;
+      var MealFrequency;
+      var MealTimings;
+      var SnackingHabits;   
+      var BreakfastRegularity;
+      var ProteinIntake;
+      var LifeStyleActivity;      
+      var GoalsPreferences;
+    </script>
+
+    <h1>Diet Form</h1>
+    
+    <div class="row1">
+      <div class="row1col1">
+        <table>
+          <tr>
+            <td colspan="2" style="text-align:center">
+              <h2>Personal Data</h2>
+            </td>
+          </tr>
+          <tr>
+            <td>First Name</td>
+            <td>
+              <input type="text" name="firstName" />
+            </td>
+          </tr>
+          <tr>
+            <td>Last Name</td>
+            <td><input type="text" name="lastName" /></td>
+          </tr>
+          <tr>
+            <td>Gender</td>
+            <td>
+              <select name="gender">
+                <option value="Select">-- Select --</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Others">Others</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>E-mail</td>
+            <td><input type="email" name="email" /></td>
+          </tr>
+          <tr>
+            <td>Age</td>
+            <td><input type="text" name="age" /></td>
+          </tr>
+          <tr>
+            <td>Height</td>
+            <td><input type="text" name="height" /></td>
+          </tr>
+        </table>
+      </div>
+      
+      <div class="row1col2">
+        <table>
+          <tr>
+            <td colspan="4" style="text-align: center;">
+              <h2>Medical History</h2>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="diabetes">Diabetes</label>
+            </td>
+            <td>
+              <input type="radio" name="diabetes" value="yes"> Yes
+              <input type="radio" name="diabetes" value="no"> No
+            </td>
+            <td>
+              <label for="bloodpresure">Blood Presure</label>
+            </td>
+            <td>
+              <input type="radio" name="bloodpresure" value="yes"> Yes
+              <input type="radio" name="bloodpresure" value="no"> No
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="hypertension">Hypertension</label>
+            </td>
+            <td>
+              <input type="radio" name="hypertension" value="yes"> Yes
+              <input type="radio" name="hypertension" value="no"> No
+            </td>
+            <td>
+              <label for="sugar">Sugar</label>
+            </td>
+            <td>
+              <input type="radio" name="sugar" value="yes"> Yes
+              <input type="radio" name="sugar" value="no"> No
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="thyroid">Thycoid</label>
+            </td>
+            <td>
+              <input type="radio" name="thyroid" value="yes"> Yes
+              <input type="radio" name="thyroid" value="no"> No
+            </td>
+            <td>
+              <label for="acidity">Acidity</label>
+            </td>
+            <td>
+              <input type="radio" name="acidity" value="yes"> Yes
+              <input type="radio" name="acidity" value="no"> No
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="pcod">PCOD</label>
+            </td>
+            <td>
+              <input type="radio" name="pcod" value="yes"> Yes
+              <input type="radio" name="pcod" value="no"> No
+            </td>
+            <td>
+              <label for="alergies">Alergies</label>
+            </td>
+            <td>
+              <input type="radio" name="alergies" value="yes"> Yes
+              <input type="radio" name="alergies" value="no"> No
+            </td>
+          </tr>
+        </table>
+      </div>
+    </div>
+    
+    <div class="row2">
+      <table>
+        <tr>
+          <td colspan="5" style="text-align: center;"><h2>Diet Habits</h2></td>
+        </tr>
+        <tr>
+          <td>Meal Frequency</td>
+          <td>
+            <input type="radio" name="mealfrequency" value="1">
+            <label for="mealfrequency">1 meal</label>
+          </td>
+          <td>
+            <input type="radio" name="mealfrequency" value="2">
+            <label for="mealfrequency">2 meal</label>
+          </td>
+          <td>
+            <input type="radio" name="mealfrequency" value="3">
+            <label for="mealfrequency">3 meal</label>
+          </td>
+          <td>
+            <input type="radio" name="mealfrequency" value="more">
+            <label for="mealfrequency"> >3 meal</label>
+          </td>
+        </tr>
+        <tr>
+          <td>Meal Timings</td>
+          <td>
+            <label for="Morning">Morning</label>
+            <input type="time" name="morning">
+          </td>
+          <td>
+            <label for="Afternoon">Afternoon</label>
+            <input type="time" name="afternoon">
+          </td>
+          <td>
+            <label for="Night">Night</label>
+            <input type="time" name="night">
+          </td>
+        </tr>
+        <tr>
+          <td>
+            Snacking Habits
+          </td>
+          <td>
+            <label for="Rarely">Rarely</label>
+            <input type="radio" name = "snack" value="rarely">
+          </td>
+          <td>
+            <label for="Occasionally">Occasionally</label>
+            <input type="radio" name="snack" value="occasionally">
+          </td>
+          <td>
+            <label for="Frequently">Frequently</label>
+            <input type="radio" name="snack" value="frequently">
+          </td>
+        </tr>
+        <tr>
+          <td>Breakfast Regularity</td>
+          <td>
+            <label for="Daily">Daily</label>
+            <input type="radio" name="breakfast" value="daily">
+          </td>
+          <td>
+            <label for="Sometimes">Sometimes</label>
+            <input type="radio" name="breakfast" value="sometimes">
+          </td>
+          <td>
+            <label for="Skipoften">Skip often</label>
+            <input type="radio" name="breakfast" value="skipoften">
+          </td>
+        </tr>
+        <tr>
+          <td>Protein Intake</td>
+          <td>
+            <label for="protein">Eggs</label>
+            <input type="radio" name="protein" value="eggs">
+          </td>
+          <td>
+            <label for="protein">Meat</label>
+            <input type="radio" name="protein" value="meat">
+          </td>
+          <td>
+            <label for="protein">Supplements</label>
+            <input type="radio" name="protein" value="supplements">
+          </td>
+          <td>
+            <label for="protein">None</label>
+            <input type="radio" name="protein" value="none">
+          </td>
+        </tr>
+      </table>
+    </div>
+    
+    <div class="row3">
+      <div>
+        <h2>LifeStyle & Activity</h2>
+        <table>
+          <tr>
+            <td>
+              <input type="radio" name="activity" value="noexercise">
+              <label for="noexercise">No Excercise</label>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <input type="radio" name="activity" value="lightly">
+              <label for="lightly">Lightly active</label>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <input type="radio" name="activity" value="moderately">
+              <label for="Moderately">Moderately active</label>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <input type="radio" name="activity" value="veryactive">
+              <label for="Veryactive">Very Active</label>
+            </td>
+          </tr>
+        </table>
+      </div>
+      
+      <div>
+        <table>
+          <tr>
+            <td colspan="2" style="text-align: center;"><h2>Goals/Preferences</h2></td>
+          </tr>
+          <tr>
+            <td>
+              <input type="radio" name="goal" value="weightloss">
+              <label for="weightloss">Weight Loss</label>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <input type="radio" name="goal" value="weightgain">
+              <label for="weightgain">Weight Gain</label>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <input type="radio" name="goal" value="maintain">
+              <label for="maintain">Maintain Weight</label>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <input type="radio" name="goal" value="energy">
+              <label for="Improve Energy">Improve Energy</label>
+            </td>
+          </tr>
+        </table>
+      </div>
+    </div>
+    
+    <button class="submit-btn" type="button" onclick="submitForm()">Submit</button>
+    
+    <script>
+      // Form submission function
+      function submitForm() {
+        // Get form values
+        FirstName = document.querySelector('input[name="firstName"]').value;
+        LastName = document.querySelector('input[name="lastName"]').value;
+        Gender = document.querySelector('select[name="gender"]').value;
+        Email = document.querySelector('input[name="email"]').value;
+        Age = document.querySelector('input[name="age"]').value;
+        Height = document.querySelector('input[name="height"]').value;
+        
+        // Get medical history values
+        Diabetes = document.querySelector('input[name="diabetes"]:checked')?.value || '';
+        BloodPressure = document.querySelector('input[name="bloodpresure"]:checked')?.value || '';
+        Hypertension = document.querySelector('input[name="hypertension"]:checked')?.value || '';
+        Sugar = document.querySelector('input[name="sugar"]:checked')?.value || '';
+        Thyroid = document.querySelector('input[name="thyroid"]:checked')?.value || '';
+        Acidity = document.querySelector('input[name="acidity"]:checked')?.value || '';
+        PCOD = document.querySelector('input[name="pcod"]:checked')?.value || '';
+        Alergies = document.querySelector('input[name="alergies"]:checked')?.value || '';
+        
+        // Get diet habits values
+        MealFrequency = document.querySelector('input[name="mealfrequency"]:checked')?.value || '';
+        MealTimings = {
+          morning: document.querySelector('input[name="morning"]').value,
+          afternoon: document.querySelector('input[name="afternoon"]').value,
+          night: document.querySelector('input[name="night"]').value
+        };
+        SnackingHabits = document.querySelector('input[name="snack"]:checked')?.value || '';
+        BreakfastRegularity = document.querySelector('input[name="breakfast"]:checked')?.value || '';
+        ProteinIntake = document.querySelector('input[name="protein"]:checked')?.value || '';
+        
+        // Get lifestyle and goals values
+        LifeStyleActivity = document.querySelector('input[name="activity"]:checked')?.value || '';
+        GoalsPreferences = document.querySelector('input[name="goal"]:checked')?.value || '';
+        
+        // Display confirmation
+        alert("Form submitted successfully! Thank you for providing your information.");
+        
+        // Log the data (in a real application, you would send this to a server)
+        console.log({
+          personalData: { FirstName, LastName, Gender, Email, Age, Height },
+          medicalHistory: { Diabetes, BloodPressure, Hypertension, Sugar, Thyroid, Acidity, PCOD, Alergies },
+          dietHabits: { MealFrequency, MealTimings, SnackingHabits, BreakfastRegularity, ProteinIntake },
+          lifestyleAndGoals: { LifeStyleActivity, GoalsPreferences }
+        });
+      }
+    </script>
+  </body>
+</html>
